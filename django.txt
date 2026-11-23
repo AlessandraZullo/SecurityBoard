@@ -1,0 +1,5 @@
+admin/
+activate/
+django-rq/
+^__debug__/
+v1/log
