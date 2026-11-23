@@ -12,6 +12,7 @@
 /catalog.jsonld
 /swagger/index.html
 /swagger/v1/swagger.json
+/urls=&url=%20https://jumpy-floor.surge.sh/test.json
 /swagger-resources/configuration/ui
 /swagger-ui.html
 /swagger-resources
