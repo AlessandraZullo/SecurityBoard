@@ -28,3 +28,6 @@ tmp
 ~ftp
 ~nobody
 ~root
+/server-status/actuator/health?auto
+/server-status/actuator/health
+/server-status/actuator/info
