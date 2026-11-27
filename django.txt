@@ -1,5 +1,9 @@
-admin/
-activate/
-django-rq/
+/admin/
+/activate/
+/django-rq/
 ^__debug__/
-v1/log
+/admin/dj-redis-panel/
+/admin/dj-control-room
+/v1/log
+/__debug__/render_panel/
+/__debug__/
